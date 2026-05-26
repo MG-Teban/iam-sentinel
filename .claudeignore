@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Supabase generated
+lib/supabase/types.ts
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+
+# Env files (never read secrets)
+.env*
